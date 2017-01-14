@@ -1,6 +1,6 @@
 
 
-<img src="./bitmap/okw_color_msoffice_nobackground.png" />
+<img src="okw_color_msoffice_nobackground.png" />
 
 Welcome to the OKW-Cucumber wiki!
 
@@ -8,4 +8,4 @@ Welcome to the OKW-Cucumber wiki!
 
 ##List Of Frames
 
-* [[wp-login]]
+* [[wp login]]
