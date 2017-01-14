@@ -2,7 +2,7 @@
 
 ## With Error-Message
 
-<img src="./bitmap/wp-login_withErrorMsg.jpeg">
+<img src="wp-login_withErrorMsg.jpeg">
 
 ## All FN´s of `WP-Login` Window 
 | FN            | Type          |
