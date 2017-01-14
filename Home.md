@@ -8,4 +8,4 @@ Welcome to the OKW-Cucumber wiki!
 
 ##List Of Frames
 
-* [[wp-login]]
+* [[wp login]]
