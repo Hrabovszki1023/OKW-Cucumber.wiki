@@ -10,16 +10,16 @@ wp_format is directly derived from SeRadioList
 
 This RadioButtons are implemented: 
 
-```Standard```,
-```Aside```,
-```Image```,
-```Video```,
-```Quote```,
-```Link```,
-```Gallery```,
-```Status```,
-```Audio```,
-```Chat```
+`Standard`,
+`Aside`,
+`Image`,
+`Video`,
+`Quote`,
+`Link`,
+`Gallery`,
+`Status`,
+`Audio`,
+`Chat`
 
 
 ##ChildObjects
