@@ -15,4 +15,4 @@ Welcome to the OKW-Cucumber wiki!
 
 ## List Of GUI-Adapter
 
-*[[wp_format]]
+* [[wp_format]]
