@@ -4,11 +4,11 @@
 
 ## Derived
 
-wp_format is directly derived from SeRadioList
+`wp_format` is directly derived from SeRadioList
 
 ## Implements
 
-This RadioButtons are implemented: 
+This RadioButtons are implemented as Childs in the class `wp_format`: 
 
 `Standard`,
 `Aside`,
